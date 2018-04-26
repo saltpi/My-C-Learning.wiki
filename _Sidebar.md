@@ -1,1 +1,2 @@
-😁
+- [Blog](https://ourfor.top)
+- [GitHub](https://github.com)
