@@ -52,13 +52,13 @@ cat ~/.ssh/id_rsa.pub                           #查看公钥，同时将它添�
 ```
 
 那么一般情况下怎样执行这些命令呢？
-1. cd <working directory>          #<working directory>是工作文件夹，不可为空
-2. git init                        #初始化，使其可被Git管理
-3. git remote add origin <repo url>     #添加远程仓库，需要在代码托管网站新建一个Repository
-4. git add .
-5. git pull --rebase origin master      #首次使用，需要加--rebase
-6. git pull -u origin master            #将本地代码推送到远程仓库
-7. git pull -f origin master            #第6条执行失败可使用强制推送
+1 . cd <working directory>          #<working directory>是工作文件夹，不可为空
+2 . git init                        #初始化，使其可被Git管理
+3 . git remote add origin <repo url>     #添加远程仓库，需要在代码托管网站新建一个Repository
+4 . git add .
+5 . git pull --rebase origin master      #首次使用，需要加--rebase
+6 . git pull -u origin master            #将本地代码推送到远程仓库
+7 . git pull -f origin master            #第6条执行失败可使用强制推送
 
 ***相关链接***
 - [git官方文档](https://git-scm.com/book/en/v2)
