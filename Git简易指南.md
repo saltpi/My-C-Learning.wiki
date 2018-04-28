@@ -21,6 +21,13 @@ cat ~/.ssh/id_rsa.pub     #查看公钥
 ```bash
 git status
 ```
+- 添加文件到缓冲区
+```bash
+git add .     #添加此目录下所有文件,接下来两个效果相同
+git add *     
+git add -A   
+```
+
 - 推送到远程仓库
 ```bash
 git push -u origin master      #推送到分支master
@@ -39,4 +46,4 @@ git commit -m "注释信息"             #告诉git提交，并备注说明
 
 ***相关链接***
 - [git官方文档](https://git-scm.com/book/en/v2)
-- [git guide]()
+- [git guide](http://rogerdudler.github.io/git-guide/)
