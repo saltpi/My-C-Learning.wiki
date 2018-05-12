@@ -29,3 +29,8 @@ sudo touch -f /S*/L*/E*
 sudo touch -f /L*/E*
 sudo kextcache -Boot -U /
 ```
+- adb截屏命令
+```bash
+adb shell screencap -p /sdcard/screenshot.png   #截取当前屏幕，保存到sacard
+adb pull /sdcard/screenshot.png .               #pull到当前目录
+```
