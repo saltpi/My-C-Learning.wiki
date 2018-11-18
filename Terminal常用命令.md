@@ -29,6 +29,11 @@ sudo touch -f /S*/L*/E*
 sudo touch -f /L*/E*
 sudo kextcache -Boot -U /
 ```
+- 安装SDK
+```bash
+brew cask install android-sdk
+```
+
 - adb截屏命令
 ```bash
 adb shell screencap -p /sdcard/screenshot.png   #截取当前屏幕，保存到sacard
