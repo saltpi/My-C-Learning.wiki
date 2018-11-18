@@ -31,7 +31,7 @@ sudo kextcache -Boot -U /
 ```
 - 安装SDK
 ```bash
-brew cask install android-sdk
+brew cask install android-sdk android-platform-tools
 ```
 
 - adb截屏命令
