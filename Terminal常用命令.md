@@ -39,3 +39,18 @@ brew cask install android-sdk android-platform-tools
 adb shell screencap -p /sdcard/screenshot.png   #截取当前屏幕，保存到sacard
 adb pull /sdcard/screenshot.png .               #pull到当前目录
 ```
+
+- adb安装命令
+```bash
+adb shell install -s pathOfPackage.apk
+```
+
+- adb隐藏虚拟按键
+```bash
+adb shell settings put global policy_control immersive.navigation=*
+```
+
+- adb调整dpi
+```bash
+adb shell wm density 410
+```
